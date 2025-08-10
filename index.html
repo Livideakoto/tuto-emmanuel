@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        header {
+            background-color: transparent;
+            height: 70px;
+            width: 100%;
+
+            position: fixed;
+            z-index: 30;
+        }
+        .container{
+            max-width: 1170px;
+            margin: 0 auto;
+        }
+        .navbar{
+            height: 70px;
+            background-color: #f80;
+        }
+        .hero{
+            width: 100%;
+            height: 700px;
+            overflow: hidden;
+        }
+        .main .hero .container{ height: 100%; background-color: #eee; }
+        .main .hero:nth-child(odd) .container{ background-color: #aaa; }
+
+        .video-hero {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            z-index: 5;
+        }
+        .relative{ position: relative; }
+        /* .flex-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            height: 100%;
+            z-index: 10;
+
+            padding-bottom: 70px;
+            row-gap: 30px;
+        } */
+        .main .hero .flex-container{ background-color: transparent !important; }
+        .flex-container p{
+            width: 50%;
+            font-size: 1.3em;
+        }
+        .bold{ font-weight: bold; }
+        .btn{
+            display: flex;
+            height: 60px;
+            background-color: blue;
+            color: #fff;
+
+            justify-content: center;
+            align-items: center;
+            padding: 0 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            border-radius: 7px;
+
+            transition: all ease-in .3s;
+        }
+        .btn:hover{ opacity: .7; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container navbar"></div>
+    </header>
+    <main class="main">
+        <section class="hero relative">
+            <video src="welcome.mp4" controls loop class="video-hero"></video>
+            <div class="container flex flex-col justify-end items-center h-full z-10 !bg-[transparent] pb-[70px] gap-y-[30px] relative">
+                <p class="w-1/2 text-[1.3em]"><span class="bold">BUSY Bar</span> est un dipositif multi-outil de productivité avec un écran LED pixélisé. Minuteur de concentration avec fonction de blocage des distraction sur votre téléphone et PC Entèrement personnalisable , open source et prêt pour la maison connecté</p>
+                <a href="#" class="btn">Acheter</a>
+            </div>
+        </section>
+        <section class="hero">
+            <div class="container"></div>
+        </section>
+    </main>
+</body>
+</html>
